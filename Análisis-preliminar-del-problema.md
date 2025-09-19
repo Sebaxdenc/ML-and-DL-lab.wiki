@@ -75,6 +75,4 @@ Price_euros | Numérica continua | Target, precio en euros
 <hr>
 </body></html><!--EndFragment-->
 </body>
-</html>Aquí tienes mi análisis para el dataset *Laptop Price* de Kaggle con la información que diste + lo que pude averiguar:
-
----
+</html>
