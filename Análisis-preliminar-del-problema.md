@@ -28,35 +28,8 @@ Price_euros | Numérica continua | Target, precio en euros
 
 <hr>
 <h2>c. Protocolo de adquisición / generación de datos</h2>
-<p>Esto es lo que encontré acerca de cómo fueron recolectados o preparados los datos, aunque no encontré un protocolo detallado oficial, sino inferencias basadas en notebooks / análisis públicos:</p>
-<ul>
-<li>
-<p>El dataset fue publicado por “muhammetvarl” en Kaggle. La descripción pública indica las columnas que contiene. (<a href="https://www.kaggle.com/datasets/muhammetvarl/laptop-price?utm_source=chatgpt.com" title="Laptop Price">Kaggle</a>)</p>
-</li>
-<li>
-<p>No encontré una documentación detallada pública que explique <em>desde qué fuentes</em> exactamente se obtuvieron los datos (tiendas online, comparadores, fabricantes, etc.).</p>
-</li>
-<li>
-<p>En algunos trabajos que usan este dataset (por ejemplo: “Laptop Price Range Prediction with Machine Learning Methods”) mencionan lo siguiente del protocolo:</p>
-<ol>
-<li>
-<p><strong>Número de filas</strong>: alrededor de <em>1303 laptops</em> en ese uso particular del dataset. (<a href="https://dergipark.org.tr/tr/download/article-file/3644280?utm_source=chatgpt.com" title="Laptop Price Range Prediction with Machine Learning ...">dergipark.org.tr</a>)</p>
-</li>
-<li>
-<p><strong>Limpieza de datos</strong>: eliminar unidades literales (“GB”, “Kg”) de columnas como <em>Ram</em> o <em>Weight</em> para convertirlos en valores numéricos. (<a href="https://dergipark.org.tr/tr/download/article-file/3644280?utm_source=chatgpt.com" title="Laptop Price Range Prediction with Machine Learning ...">dergipark.org.tr</a>)</p>
-</li>
-<li>
-<p><strong>Ingeniería de características (feature engineering)</strong>: por ejemplo, extraer si tiene pantalla táctil, separar velocidad del CPU, agrupar CPU/GPU por marca/familia, etc. (<a href="https://dergipark.org.tr/tr/download/article-file/3644280?utm_source=chatgpt.com" title="Laptop Price Range Prediction with Machine Learning ...">dergipark.org.tr</a>)</p>
-</li>
-<li>
-<p><strong>Preprocesamiento</strong>: manejo de valores faltantes, normalización o transformación de variables categóricas (por ejemplo label encoding). (<a href="https://dergipark.org.tr/tr/download/article-file/3644280?utm_source=chatgpt.com" title="Laptop Price Range Prediction with Machine Learning ...">dergipark.org.tr</a>)</p>
-</li>
-</ol>
-</li>
-<li>
-
-</li>
-</ul>
+<p>No se encontró información oficial sobre el origen exacto de los datos.
+Pero probablemente fueron recolectados mediante web scraping de sitios de comercio electrónico o comparadores de precios, extrayendo especificaciones técnicas y precios, para luego consolidarlos en el dataset.</p>
 <hr>
 </body></html><!--EndFragment-->
 </body>
