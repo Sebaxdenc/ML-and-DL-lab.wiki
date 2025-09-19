@@ -69,11 +69,11 @@ Price_euros | Numérica continua | Target, precio en euros
 </ol>
 </li>
 <li>
-<p>No encontré que haya un protocolo claro de muestreo (cómo seleccionaron los laptops), ni si los datos abarcan un intervalo de tiempo específico, si hay sesgos geográficos, etc.</p>
+
 </li>
 </ul>
 <hr>
-<p>Si quieres, puedo revisar más a fondo (por ejemplo, notebooks públicos que usan ese dataset) para ver si logro encontrar el origen exacto de los datos, cuándo se recogieron, en qué países, etc. ¿Te lo busco?</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>Aquí tienes mi análisis para el dataset *Laptop Price* de Kaggle con la información que diste + lo que pude averiguar:
 
