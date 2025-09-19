@@ -19,7 +19,7 @@ TypeName | Categórica nominal | Tipo de laptop (Notebook, Gaming, etc.)
 Inches | Numérica continua | Tamaño de pantalla en pulgadas
 ScreenResolution | Categórica nominal | Resolución de pantalla (por ejemplo “1920x1080”)
 Cpu | Categórica nominal | Modelo de CPU, marca, etc.
-Ram | Categórica que puede convertirse en numérica | Normalmente “8GB”, “16GB”, etc. Se puede procesar para extraer el número (ej. 8, 16) que sería numérico.
+Ram | Numérica continua | Cantidad de ram en el pc
 Memory | Categórica / compuesta | Contiene tipos de memoria (HDD, SSD, capacidad etc.), podría separarse en varios atributos numéricos/categóricos
 GPU | Categórica nominal | Modelo / tipo de GPU
 OpSys | Categórica nominal | Sistema operativo
