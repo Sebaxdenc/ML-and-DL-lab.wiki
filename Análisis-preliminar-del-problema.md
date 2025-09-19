@@ -26,16 +26,6 @@ OpSys | Categórica nominal | Sistema operativo
 Weight | Numérica continua | Peso en kg
 Price_euros | Numérica continua | Target, precio en euros
 
-
-<p>Adicionalmente:</p>
-<ul>
-<li>
-<p>No parece haber variables binarias explícitas, pero algunas características pueden convertirse en binarias si se definen: por ejemplo, podrías crear una variable <em>IsTouchScreen</em> si esa información se deriva, etc.</p>
-</li>
-<li>
-<p>Tampoco hay variables ordinales aparentes, salvo si alguna de las capacidades de RAM o precios se categoriza en rangos.</p>
-</li>
-</ul>
 <hr>
 <h2>c. Protocolo de adquisición / generación de datos</h2>
 <p>Esto es lo que encontré acerca de cómo fueron recolectados o preparados los datos, aunque no encontré un protocolo detallado oficial, sino inferencias basadas en notebooks / análisis públicos:</p>
