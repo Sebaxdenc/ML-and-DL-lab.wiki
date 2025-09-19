@@ -3,14 +3,9 @@
 <!--StartFragment--><html><head></head><body>
 <hr>
 <h2>a. ¿Clasificación o regresión? Definición del <em>target</em></h2>
-<ul>
-<li>
-<p>Es un <strong>problema de regresión</strong>, porque la variable objetivo (target) es <strong>Price_euros</strong>, que es una variable numérica continua (el precio en euros).</p>
-</li>
-<li>
-<p>En la regresión, el modelo intenta predecir un valor numérico continuo, no asignar a clases discreta.</p>
-</li>
-</ul>
+
+<p>Es un problema de regresión, porque la variable objetivo (target) es <strong>Price_euros</strong>, que es una variable numérica continua (el precio en euros). En la regresión, el modelo intenta predecir un valor numérico continuo, no asignar a clases discreta.</p>
+
 <p><strong>Target (variable objetivo):</strong> <em>Price_euros</em></p>
 <hr>
 <h2>b. Clasificación de las características en tipos de variables</h2>
