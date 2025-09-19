@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Aquí tienes mi análisis para el dataset <em>Laptop Price</em> de Kaggle con la información que diste + lo que pude averiguar:</p>
+<!--StartFragment--><html><head></head><body>
 <hr>
 <h2>a. ¿Clasificación o regresión? Definición del <em>target</em></h2>
 <ul>
