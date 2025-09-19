@@ -23,7 +23,7 @@ Ram | Numérica continua | Cantidad de ram en el pc
 Memory | Categórica / compuesta | Contiene tipos de memoria (HDD, SSD, capacidad etc.), podría separarse en varios atributos numéricos/categóricos
 GPU | Categórica nominal | Modelo / tipo de GPU
 OpSys | Categórica nominal | Sistema operativo
-Weight | Categórica que se puede convertir en numérica | Normalmente incluye la unidad (Kg), podría extraerse como número decimal continuo
+Weight | Numérica continua | Peso en kg
 Price_euros | Numérica continua | Target, precio en euros
 
 
