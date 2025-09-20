@@ -39,13 +39,21 @@ La gráfica también muestra cómo se ajusta una regresión lineal sobre los dat
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/01bf8dac-fd2d-40f3-9776-a31be51060a7" />
 
+Se observa una clara tendencia positiva: a mayor RAM, el precio suele ser más alto. Esto indica que la RAM es una variable importante para predecir el precio.
+La línea de regresión refuerza esta relación, mostrando que el modelo puede captar bien el efecto de la RAM sobre el precio.
+Hay dispersión y algunos outliers (laptops con mucha RAM y precios extremos), pero la tendencia general es consistente.
+Permite visualizar que la mayoría de los datos están en rangos bajos y medios de RAM, pero los valores altos de RAM suelen asociarse a precios elevados.
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/0af78a79-7692-44da-96fb-0c3b2f454634" />
+
 Se observa una tendencia positiva: a mayor ppi, el precio tiende a ser más alto. Esto indica que las laptops con pantallas de mayor calidad suelen ser más caras.
 La dispersión de los puntos muestra que, aunque hay una relación, no es perfecta; otros factores también influyen en el precio.
 La línea de regresión ayuda a visualizar la correlación y confirma que el ppi es una variable relevante para predecir el precio.
 Permite identificar posibles outliers, como laptops con ppi muy alto y precios extremos.
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/0af78a79-7692-44da-96fb-0c3b2f454634" />
-
-
-
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/a68c0c6f-36f3-43b9-9bf7-d64dfb31cb51" />
+
+La tendencia es ligeramente positiva, pero débil: a mayor peso, el precio tiende a subir un poco, aunque la relación no es fuerte.
+Hay mucha dispersión en los datos, lo que indica que el peso no es un factor determinante para el precio.
+La línea de regresión es casi horizontal, mostrando que el peso tiene poca influencia directa en el precio comparado con otras variables como RAM o ppi.
+Permite ver que la mayoría de las laptops pesan entre 1 y 2.5 kg, y que los precios varían mucho dentro de ese rango.
